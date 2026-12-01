@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-29T20:31:00.067222+00:00",
-  "item_count": 3899,
+  "generated_at": "2026-12-01T02:02:30.199197+00:00",
+  "item_count": 3908,
   "stores": [
     {
       "id": "american-tall",
       "name": "American Tall",
-      "fetched": 1543,
-      "kept": 1543,
-      "seconds": 8.4,
+      "fetched": 1545,
+      "kept": 1545,
+      "seconds": 8.9,
       "error": null,
       "ok": true
     },
@@ -16,16 +16,16 @@
       "name": "TallSlim Tees",
       "fetched": 50,
       "kept": 48,
-      "seconds": 0.3,
+      "seconds": 0.5,
       "error": null,
       "ok": true
     },
     {
       "id": "alloy-apparel",
       "name": "Alloy Apparel",
-      "fetched": 240,
-      "kept": 240,
-      "seconds": 0.3,
+      "fetched": 238,
+      "kept": 238,
+      "seconds": 0.4,
       "error": null,
       "ok": true
     },
@@ -34,7 +34,7 @@
       "name": "Tall Size",
       "fetched": 981,
       "kept": 980,
-      "seconds": 5.1,
+      "seconds": 5.0,
       "error": null,
       "ok": true
     },
@@ -43,16 +43,16 @@
       "name": "Amalli Talli",
       "fetched": 248,
       "kept": 247,
-      "seconds": 0.3,
+      "seconds": 0.4,
       "error": null,
       "ok": true
     },
     {
       "id": "true-classic",
       "name": "True Classic",
-      "fetched": 289,
-      "kept": 289,
-      "seconds": 1.4,
+      "fetched": 298,
+      "kept": 298,
+      "seconds": 1.6,
       "error": null,
       "ok": true
     },
@@ -61,7 +61,7 @@
       "name": "DUER",
       "fetched": 69,
       "kept": 69,
-      "seconds": 0.3,
+      "seconds": 0.4,
       "error": null,
       "ok": true
     },
@@ -70,7 +70,7 @@
       "name": "Haggar",
       "fetched": 62,
       "kept": 62,
-      "seconds": 0.3,
+      "seconds": 0.4,
       "error": null,
       "ok": true
     },
@@ -79,12 +79,12 @@
       "name": "Eddie Bauer",
       "fetched": 1073,
       "kept": 421,
-      "seconds": 8.1,
+      "seconds": 8.5,
       "error": null,
       "ok": true
     }
   ],
   "ok_stores": 9,
   "failed_stores": [],
-  "duration_seconds": 37.2
+  "duration_seconds": 38.7
 }
