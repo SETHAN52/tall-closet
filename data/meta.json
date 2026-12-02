@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-01T02:02:30.199197+00:00",
-  "item_count": 3908,
+  "generated_at": "2026-12-02T10:54:28.271699+00:00",
+  "item_count": 3863,
   "stores": [
     {
       "id": "american-tall",
       "name": "American Tall",
-      "fetched": 1545,
-      "kept": 1545,
-      "seconds": 8.9,
+      "fetched": 1534,
+      "kept": 1534,
+      "seconds": 9.6,
       "error": null,
       "ok": true
     },
@@ -16,7 +16,7 @@
       "name": "TallSlim Tees",
       "fetched": 50,
       "kept": 48,
-      "seconds": 0.5,
+      "seconds": 0.6,
       "error": null,
       "ok": true
     },
@@ -25,16 +25,16 @@
       "name": "Alloy Apparel",
       "fetched": 238,
       "kept": 238,
-      "seconds": 0.4,
+      "seconds": 4.2,
       "error": null,
       "ok": true
     },
     {
       "id": "tall-size",
       "name": "Tall Size",
-      "fetched": 981,
-      "kept": 980,
-      "seconds": 5.0,
+      "fetched": 972,
+      "kept": 971,
+      "seconds": 86.1,
       "error": null,
       "ok": true
     },
@@ -43,15 +43,15 @@
       "name": "Amalli Talli",
       "fetched": 248,
       "kept": 247,
-      "seconds": 0.4,
+      "seconds": 1.0,
       "error": null,
       "ok": true
     },
     {
       "id": "true-classic",
       "name": "True Classic",
-      "fetched": 298,
-      "kept": 298,
+      "fetched": 276,
+      "kept": 276,
       "seconds": 1.6,
       "error": null,
       "ok": true
@@ -59,9 +59,9 @@
     {
       "id": "duer",
       "name": "DUER",
-      "fetched": 69,
-      "kept": 69,
-      "seconds": 0.4,
+      "fetched": 66,
+      "kept": 66,
+      "seconds": 0.5,
       "error": null,
       "ok": true
     },
@@ -70,7 +70,7 @@
       "name": "Haggar",
       "fetched": 62,
       "kept": 62,
-      "seconds": 0.4,
+      "seconds": 0.5,
       "error": null,
       "ok": true
     },
@@ -79,12 +79,12 @@
       "name": "Eddie Bauer",
       "fetched": 1073,
       "kept": 421,
-      "seconds": 8.5,
+      "seconds": 9.0,
       "error": null,
       "ok": true
     }
   ],
   "ok_stores": 9,
   "failed_stores": [],
-  "duration_seconds": 38.7
+  "duration_seconds": 125.9
 }
