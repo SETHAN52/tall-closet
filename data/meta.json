@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-08T01:59:42.914022+00:00",
-  "item_count": 3863,
+  "generated_at": "2026-12-08T23:33:12.057157+00:00",
+  "item_count": 3830,
   "stores": [
     {
       "id": "american-tall",
       "name": "American Tall",
-      "fetched": 1519,
-      "kept": 1519,
-      "seconds": 9.1,
+      "fetched": 1510,
+      "kept": 1510,
+      "seconds": 9.2,
       "error": null,
       "ok": true
     },
@@ -32,8 +32,8 @@
     {
       "id": "tall-size",
       "name": "Tall Size",
-      "fetched": 981,
-      "kept": 980,
+      "fetched": 975,
+      "kept": 974,
       "seconds": 4.7,
       "error": null,
       "ok": true
@@ -50,8 +50,8 @@
     {
       "id": "true-classic",
       "name": "True Classic",
-      "fetched": 278,
-      "kept": 278,
+      "fetched": 260,
+      "kept": 260,
       "seconds": 1.5,
       "error": null,
       "ok": true
@@ -61,7 +61,7 @@
       "name": "DUER",
       "fetched": 66,
       "kept": 66,
-      "seconds": 0.5,
+      "seconds": 0.4,
       "error": null,
       "ok": true
     },
@@ -79,7 +79,7 @@
       "name": "Eddie Bauer",
       "fetched": 1074,
       "kept": 421,
-      "seconds": 8.3,
+      "seconds": 8.4,
       "error": null,
       "ok": true
     }
