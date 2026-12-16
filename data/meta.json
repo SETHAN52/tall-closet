@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-16T05:57:24.203306+00:00",
-  "item_count": 4709,
+  "generated_at": "2026-12-16T21:04:02.201529+00:00",
+  "item_count": 4733,
   "stores": [
     {
       "id": "american-tall",
       "name": "American Tall",
-      "fetched": 1446,
-      "kept": 1446,
-      "seconds": 7.9,
+      "fetched": 1470,
+      "kept": 1470,
+      "seconds": 8.4,
       "error": null,
       "ok": true
     },
@@ -16,7 +16,7 @@
       "name": "TallSlim Tees",
       "fetched": 51,
       "kept": 48,
-      "seconds": 0.4,
+      "seconds": 0.5,
       "error": null,
       "ok": true
     },
@@ -25,7 +25,7 @@
       "name": "Alloy Apparel",
       "fetched": 239,
       "kept": 239,
-      "seconds": 0.6,
+      "seconds": 0.4,
       "error": null,
       "ok": true
     },
@@ -34,7 +34,7 @@
       "name": "Tall Size",
       "fetched": 1912,
       "kept": 1911,
-      "seconds": 11.0,
+      "seconds": 10.1,
       "error": null,
       "ok": true
     },
@@ -43,7 +43,7 @@
       "name": "Amalli Talli",
       "fetched": 252,
       "kept": 251,
-      "seconds": 1.6,
+      "seconds": 2.0,
       "error": null,
       "ok": true
     },
@@ -61,7 +61,7 @@
       "name": "DUER",
       "fetched": 66,
       "kept": 66,
-      "seconds": 0.3,
+      "seconds": 0.4,
       "error": null,
       "ok": true
     },
@@ -79,12 +79,12 @@
       "name": "Eddie Bauer",
       "fetched": 1074,
       "kept": 421,
-      "seconds": 9.1,
+      "seconds": 8.6,
       "error": null,
       "ok": true
     }
   ],
   "ok_stores": 9,
   "failed_stores": [],
-  "duration_seconds": 45.4
+  "duration_seconds": 45.1
 }
