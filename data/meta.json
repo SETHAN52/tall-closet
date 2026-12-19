@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-18T17:43:38.464283+00:00",
-  "item_count": 4748,
+  "generated_at": "2026-12-19T17:04:49.512412+00:00",
+  "item_count": 4676,
   "stores": [
     {
       "id": "american-tall",
       "name": "American Tall",
-      "fetched": 1482,
-      "kept": 1482,
-      "seconds": 8.6,
+      "fetched": 1478,
+      "kept": 1478,
+      "seconds": 8.5,
       "error": null,
       "ok": true
     },
@@ -16,7 +16,7 @@
       "name": "TallSlim Tees",
       "fetched": 51,
       "kept": 48,
-      "seconds": 0.6,
+      "seconds": 0.4,
       "error": null,
       "ok": true
     },
@@ -25,16 +25,16 @@
       "name": "Alloy Apparel",
       "fetched": 239,
       "kept": 239,
-      "seconds": 0.5,
+      "seconds": 0.6,
       "error": null,
       "ok": true
     },
     {
       "id": "tall-size",
       "name": "Tall Size",
-      "fetched": 1912,
-      "kept": 1911,
-      "seconds": 11.9,
+      "fetched": 1844,
+      "kept": 1843,
+      "seconds": 12.4,
       "error": null,
       "ok": true
     },
@@ -79,12 +79,12 @@
       "name": "Eddie Bauer",
       "fetched": 1074,
       "kept": 421,
-      "seconds": 9.4,
+      "seconds": 8.7,
       "error": null,
       "ok": true
     }
   ],
   "ok_stores": 9,
   "failed_stores": [],
-  "duration_seconds": 47.7
+  "duration_seconds": 47.3
 }
