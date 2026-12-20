@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-19T17:04:49.512412+00:00",
-  "item_count": 4676,
+  "generated_at": "2026-12-20T17:21:09.053909+00:00",
+  "item_count": 4669,
   "stores": [
     {
       "id": "american-tall",
       "name": "American Tall",
-      "fetched": 1478,
-      "kept": 1478,
+      "fetched": 1471,
+      "kept": 1471,
       "seconds": 8.5,
       "error": null,
       "ok": true
@@ -43,7 +43,7 @@
       "name": "Amalli Talli",
       "fetched": 252,
       "kept": 251,
-      "seconds": 1.5,
+      "seconds": 1.9,
       "error": null,
       "ok": true
     },
@@ -79,12 +79,12 @@
       "name": "Eddie Bauer",
       "fetched": 1074,
       "kept": 421,
-      "seconds": 8.7,
+      "seconds": 9.2,
       "error": null,
       "ok": true
     }
   ],
   "ok_stores": 9,
   "failed_stores": [],
-  "duration_seconds": 47.3
+  "duration_seconds": 48.3
 }
