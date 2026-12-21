@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-20T17:21:09.053909+00:00",
-  "item_count": 4669,
+  "generated_at": "2026-12-21T21:04:00.417915+00:00",
+  "item_count": 4693,
   "stores": [
     {
       "id": "american-tall",
       "name": "American Tall",
-      "fetched": 1471,
-      "kept": 1471,
-      "seconds": 8.5,
+      "fetched": 1490,
+      "kept": 1490,
+      "seconds": 8.2,
       "error": null,
       "ok": true
     },
@@ -16,16 +16,16 @@
       "name": "TallSlim Tees",
       "fetched": 51,
       "kept": 48,
-      "seconds": 0.4,
+      "seconds": 0.3,
       "error": null,
       "ok": true
     },
     {
       "id": "alloy-apparel",
       "name": "Alloy Apparel",
-      "fetched": 239,
-      "kept": 239,
-      "seconds": 0.6,
+      "fetched": 252,
+      "kept": 252,
+      "seconds": 1.4,
       "error": null,
       "ok": true
     },
@@ -34,7 +34,7 @@
       "name": "Tall Size",
       "fetched": 1844,
       "kept": 1843,
-      "seconds": 12.4,
+      "seconds": 10.2,
       "error": null,
       "ok": true
     },
@@ -43,15 +43,15 @@
       "name": "Amalli Talli",
       "fetched": 252,
       "kept": 251,
-      "seconds": 1.9,
+      "seconds": 2.1,
       "error": null,
       "ok": true
     },
     {
       "id": "true-classic",
       "name": "True Classic",
-      "fetched": 268,
-      "kept": 268,
+      "fetched": 260,
+      "kept": 260,
       "seconds": 1.6,
       "error": null,
       "ok": true
@@ -61,7 +61,7 @@
       "name": "DUER",
       "fetched": 66,
       "kept": 66,
-      "seconds": 0.5,
+      "seconds": 0.3,
       "error": null,
       "ok": true
     },
@@ -70,7 +70,7 @@
       "name": "Haggar",
       "fetched": 62,
       "kept": 62,
-      "seconds": 0.5,
+      "seconds": 0.4,
       "error": null,
       "ok": true
     },
@@ -79,12 +79,12 @@
       "name": "Eddie Bauer",
       "fetched": 1074,
       "kept": 421,
-      "seconds": 9.2,
+      "seconds": 8.6,
       "error": null,
       "ok": true
     }
   ],
   "ok_stores": 9,
   "failed_stores": [],
-  "duration_seconds": 48.3
+  "duration_seconds": 45.7
 }
