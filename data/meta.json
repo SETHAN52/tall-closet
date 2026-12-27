@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-26T17:40:50.420891+00:00",
-  "item_count": 5028,
+  "generated_at": "2026-12-27T18:04:36.007993+00:00",
+  "item_count": 5017,
   "stores": [
     {
       "id": "american-tall",
       "name": "American Tall",
-      "fetched": 1503,
-      "kept": 1503,
-      "seconds": 8.7,
+      "fetched": 1493,
+      "kept": 1493,
+      "seconds": 7.8,
       "error": null,
       "ok": true
     },
@@ -23,9 +23,9 @@
     {
       "id": "alloy-apparel",
       "name": "Alloy Apparel",
-      "fetched": 252,
-      "kept": 252,
-      "seconds": 1.4,
+      "fetched": 251,
+      "kept": 251,
+      "seconds": 1.5,
       "error": null,
       "ok": true
     },
@@ -34,7 +34,7 @@
       "name": "Tall Size",
       "fetched": 1845,
       "kept": 1844,
-      "seconds": 9.5,
+      "seconds": 9.7,
       "error": null,
       "ok": true
     },
@@ -43,7 +43,7 @@
       "name": "Amalli Talli",
       "fetched": 252,
       "kept": 251,
-      "seconds": 1.5,
+      "seconds": 1.3,
       "error": null,
       "ok": true
     },
@@ -61,7 +61,7 @@
       "name": "DUER",
       "fetched": 66,
       "kept": 66,
-      "seconds": 0.4,
+      "seconds": 0.5,
       "error": null,
       "ok": true
     },
@@ -70,7 +70,7 @@
       "name": "Haggar",
       "fetched": 495,
       "kept": 379,
-      "seconds": 2.9,
+      "seconds": 3.1,
       "error": null,
       "ok": true
     },
@@ -79,7 +79,7 @@
       "name": "Eddie Bauer",
       "fetched": 1074,
       "kept": 421,
-      "seconds": 8.7,
+      "seconds": 9.1,
       "error": null,
       "ok": true
     }
